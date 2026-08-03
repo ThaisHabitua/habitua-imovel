@@ -37,7 +37,7 @@ export default function Home() {
           target="_blank"
           rel="noopener noreferrer"
           style={{
-            background: '#C9A96E', color: '#0A0A0A', border: 'none',
+            background: '#6B3A2A', color: '#0A0A0A', border: 'none',
             padding: '14px 30px', fontSize: '15px', fontWeight: '800',
             borderRadius: '4px', cursor: 'pointer', letterSpacing: '1px', fontFamily: 'inherit',
             textDecoration: 'none', display: 'inline-block',
@@ -52,7 +52,7 @@ export default function Home() {
         <div style={{
           display: 'inline-flex', alignItems: 'center',
           background: 'rgba(201,169,110,0.12)', border: '1px solid rgba(201,169,110,0.5)',
-          color: '#C9A96E', fontSize: '13px', letterSpacing: '3px',
+          color: '#6B3A2A', fontSize: '13px', letterSpacing: '3px',
           padding: '10px 22px', borderRadius: '2px', marginBottom: '32px', fontWeight: '800',
         }}>
           IMOBILIÁRIA DE CONFIANÇA
@@ -62,7 +62,7 @@ export default function Home() {
           lineHeight: '1.1', letterSpacing: '-1px',
           maxWidth: '720px', margin: '0 auto 20px',
         }}>
-          Encontre o lar perfeito<br />para a sua <span style={{ color: '#C9A96E' }}>família</span>
+          Encontre o lar perfeito<br />para a sua <span style={{ color: '#6B3A2A' }}>família</span>
         </h1>
         <p style={{ fontSize: '20px', color: 'rgba(255,255,255,0.9)', marginBottom: '48px', lineHeight: '1.7', fontWeight: '700' }}>
           Mais de 15 anos ajudando famílias a realizar o sonho da casa própria.
@@ -73,7 +73,7 @@ export default function Home() {
           maxWidth: '740px', margin: '0 auto',
           display: 'grid', gridTemplateColumns: '1fr 1fr 1fr auto',
           gap: '16px', alignItems: 'end',
-          border: '1.5px solid #C9A96E',
+          border: '1.5px solid #6B3A2A',
         }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', textAlign: 'left' }}>
             <label style={{ fontSize: '14px', color: '#0A0A0A', letterSpacing: '2px', fontWeight: '900' }}>TIPO</label>
@@ -97,7 +97,7 @@ export default function Home() {
             </select>
           </div>
           <button style={{
-            background: '#C9A96E', color: '#0A0A0A', border: 'none',
+            background: '#6B3A2A', color: '#0A0A0A', border: 'none',
             borderRadius: '4px', padding: '16px 24px', fontSize: '17px',
             fontWeight: '800', cursor: 'pointer', fontFamily: 'inherit',
             letterSpacing: '0.5px', whiteSpace: 'nowrap',
@@ -116,7 +116,7 @@ export default function Home() {
           { num: '98%', label: 'Satisfação' },
         ].map((s, i) => (
           <div key={i} style={{ padding: '28px 48px', textAlign: 'center', borderRight: i < 3 ? '0.5px solid rgba(255,255,255,0.1)' : 'none' }}>
-            <div style={{ color: '#C9A96E', fontSize: '30px', fontWeight: '800' }}>{s.num}</div>
+            <div style={{ color: '#6B3A2A', fontSize: '30px', fontWeight: '800' }}>{s.num}</div>
             <div style={{ color: 'rgba(255,255,255,0.9)', fontSize: '14px', letterSpacing: '1px', marginTop: '6px', fontWeight: '700' }}>{s.label}</div>
           </div>
         ))}
@@ -125,7 +125,7 @@ export default function Home() {
       {/* IMOVEIS EM DESTAQUE */}
       <section style={{ padding: '80px 48px', background: '#fff' }}>
         <div style={{ marginBottom: '40px' }}>
-          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#C9A96E', marginBottom: '10px', fontWeight: '800' }}>SELEÇÃO ESPECIAL</div>
+          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '10px', fontWeight: '800' }}>SELEÇÃO ESPECIAL</div>
           <h2 style={{ fontSize: '36px', fontWeight: '800', color: '#0A0A0A' }}>Imóveis em destaque</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
@@ -136,7 +136,7 @@ export default function Home() {
           ].map((im, i) => (
             <div key={i} style={{ border: '1px solid #E0DDD8', borderRadius: '8px', overflow: 'hidden', cursor: 'pointer' }}>
               <div style={{ height: '200px', background: im.bg, display: 'flex', alignItems: 'flex-start', padding: '14px' }}>
-                <span style={{ background: '#C9A96E', color: '#3a2500', fontSize: '12px', padding: '6px 14px', borderRadius: '2px', letterSpacing: '1.5px', fontWeight: '900' }}>{im.tag}</span>
+                <span style={{ background: '#6B3A2A', color: '#3a2500', fontSize: '12px', padding: '6px 14px', borderRadius: '2px', letterSpacing: '1.5px', fontWeight: '900' }}>{im.tag}</span>
               </div>
               <div style={{ padding: '24px' }}>
                 <div style={{ fontSize: '28px', fontWeight: '800', color: '#0A0A0A', marginBottom: '6px' }}>{im.preco}</div>
@@ -155,7 +155,7 @@ export default function Home() {
       {/* COMO FUNCIONA */}
       <section style={{ padding: '80px 48px', background: '#F9F8F5' }}>
         <div style={{ marginBottom: '48px', textAlign: 'center' }}>
-          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#C9A96E', marginBottom: '10px', fontWeight: '800' }}>PROCESSO SIMPLES</div>
+          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '10px', fontWeight: '800' }}>PROCESSO SIMPLES</div>
           <h2 style={{ fontSize: '36px', fontWeight: '800', color: '#0A0A0A' }}>Do sonho às chaves em 4 etapas</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '32px', maxWidth: '1100px', margin: '0 auto' }}>
@@ -184,7 +184,7 @@ export default function Home() {
       {/* DEPOIMENTOS */}
       <section style={{ padding: '80px 48px', background: '#fff' }}>
         <div style={{ marginBottom: '48px', textAlign: 'center' }}>
-          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#C9A96E', marginBottom: '10px', fontWeight: '800' }}>QUEM JÁ MUDOU DE VIDA</div>
+          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '10px', fontWeight: '800' }}>QUEM JÁ MUDOU DE VIDA</div>
           <h2 style={{ fontSize: '36px', fontWeight: '800', color: '#0A0A0A' }}>O que nossas famílias dizem</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px', maxWidth: '1100px', margin: '0 auto' }}>
@@ -194,7 +194,7 @@ export default function Home() {
             { quote: 'Em 3 meses encontramos a casa dos nossos sonhos. Profissionalismo e atenção que raramente se vê.', name: 'Lucas & Fernanda', loc: 'Compraram em Pinheiros', init: 'LF' },
           ].map((dep, i) => (
             <div key={i} style={{ border: '1px solid #E8E6E1', borderRadius: '8px', padding: '28px' }}>
-              <div style={{ color: '#C9A96E', fontSize: '18px', marginBottom: '16px', letterSpacing: '2px' }}>★★★★★</div>
+              <div style={{ color: '#6B3A2A', fontSize: '18px', marginBottom: '16px', letterSpacing: '2px' }}>★★★★★</div>
               <p style={{ fontSize: '16px', color: '#1a1a1a', lineHeight: '1.8', fontStyle: 'italic', marginBottom: '20px', fontWeight: '600' }}>"{dep.quote}"</p>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                 <div style={{
@@ -217,15 +217,15 @@ export default function Home() {
 
       {/* CTA */}
       <section style={{ background: '#0A0A0A', padding: '96px 48px', textAlign: 'center' }}>
-        <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#C9A96E', marginBottom: '20px', fontWeight: '800' }}>PRONTO PARA MUDAR?</div>
+        <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '20px', fontWeight: '800' }}>PRONTO PARA MUDAR?</div>
         <h2 style={{ fontSize: '48px', fontWeight: '800', color: '#FFFFFF', marginBottom: '16px', lineHeight: '1.15' }}>
-          A vida é feita de mudanças.<br /><span style={{ color: '#C9A96E' }}>A sua começa aqui.</span>
+          A vida é feita de mudanças.<br /><span style={{ color: '#6B3A2A' }}>A sua começa aqui.</span>
         </h2>
         <p style={{ fontSize: '19px', color: 'rgba(255,255,255,0.9)', marginBottom: '40px', lineHeight: '1.7', fontWeight: '700' }}>
           Fale com um consultor Habitua e dê o primeiro passo.
         </p>
         <div style={{ display: 'flex', gap: '14px', justifyContent: 'center' }}>
-          <a href="https://wa.me/5511960237130" target="_blank" rel="noopener noreferrer" style={{ background: '#C9A96E', color: '#0A0A0A', border: 'none', padding: '17px 38px', fontSize: '16px', fontWeight: '800', borderRadius: '4px', cursor: 'pointer', fontFamily: 'inherit', letterSpacing: '1px', textDecoration: 'none', display: 'inline-block' }}>
+          <a href="https://wa.me/5511960237130" target="_blank" rel="noopener noreferrer" style={{ background: '#6B3A2A', color: '#0A0A0A', border: 'none', padding: '17px 38px', fontSize: '16px', fontWeight: '800', borderRadius: '4px', cursor: 'pointer', fontFamily: 'inherit', letterSpacing: '1px', textDecoration: 'none', display: 'inline-block' }}>
             Falar pelo WhatsApp
           </a>
           <a href="/comprar" style={{ background: 'transparent', color: '#fff', border: '1.5px solid rgba(255,255,255,0.7)', padding: '17px 38px', fontSize: '16px', fontWeight: '700', borderRadius: '4px', cursor: 'pointer', fontFamily: 'inherit', letterSpacing: '1px', textDecoration: 'none', display: 'inline-block' }}>
