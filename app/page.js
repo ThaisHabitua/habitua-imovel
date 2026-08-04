@@ -125,7 +125,12 @@ export default function Home() {
       {/* IMOVEIS EM DESTAQUE */}
       <section style={{ padding: '80px 48px', background: '#fff' }}>
         <div style={{ marginBottom: '40px' }}>
-          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '10px', fontWeight: '800' }}>SELEÇÃO ESPECIAL</div>
+          <div style={{
+            display: 'inline-block',
+            background: 'rgba(107,58,42,0.08)', border: '1px solid rgba(107,58,42,0.3)',
+            fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A',
+            padding: '8px 20px', borderRadius: '20px', marginBottom: '10px', fontWeight: '800',
+          }}>SELEÇÃO ESPECIAL</div>
           <h2 style={{ fontSize: '36px', fontWeight: '800', color: '#0A0A0A' }}>Imóveis em destaque</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
@@ -155,7 +160,12 @@ export default function Home() {
       {/* COMO FUNCIONA */}
       <section style={{ padding: '80px 48px', background: '#F9F8F5' }}>
         <div style={{ marginBottom: '48px', textAlign: 'center' }}>
-          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '10px', fontWeight: '800' }}>PROCESSO SIMPLES</div>
+          <div style={{
+            display: 'inline-block',
+            background: 'rgba(107,58,42,0.08)', border: '1px solid rgba(107,58,42,0.3)',
+            fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A',
+            padding: '8px 20px', borderRadius: '20px', marginBottom: '10px', fontWeight: '800',
+          }}>PROCESSO SIMPLES</div>
           <h2 style={{ fontSize: '36px', fontWeight: '800', color: '#0A0A0A' }}>Do sonho às chaves em 4 etapas</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '32px', maxWidth: '1100px', margin: '0 auto' }}>
@@ -184,7 +194,12 @@ export default function Home() {
       {/* DEPOIMENTOS */}
       <section style={{ padding: '80px 48px', background: '#fff' }}>
         <div style={{ marginBottom: '48px', textAlign: 'center' }}>
-          <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '10px', fontWeight: '800' }}>QUEM JÁ MUDOU DE VIDA</div>
+          <div style={{
+            display: 'inline-block',
+            background: 'rgba(107,58,42,0.08)', border: '1px solid rgba(107,58,42,0.3)',
+            fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A',
+            padding: '8px 20px', borderRadius: '20px', marginBottom: '10px', fontWeight: '800',
+          }}>QUEM JÁ MUDOU DE VIDA</div>
           <h2 style={{ fontSize: '36px', fontWeight: '800', color: '#0A0A0A' }}>O que nossas famílias dizem</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px', maxWidth: '1100px', margin: '0 auto' }}>
@@ -217,7 +232,12 @@ export default function Home() {
 
       {/* CTA */}
       <section style={{ background: '#0A0A0A', padding: '96px 48px', textAlign: 'center' }}>
-        <div style={{ fontSize: '13px', letterSpacing: '3px', color: '#6B3A2A', marginBottom: '20px', fontWeight: '800' }}>PRONTO PARA MUDAR?</div>
+        <div style={{
+          display: 'inline-block',
+          background: 'rgba(201,169,110,0.12)', border: '1px solid rgba(201,169,110,0.5)',
+          fontSize: '13px', letterSpacing: '3px', color: '#C9A96E',
+          padding: '8px 20px', borderRadius: '20px', marginBottom: '20px', fontWeight: '800',
+        }}>PRONTO PARA MUDAR?</div>
         <h2 style={{ fontSize: '48px', fontWeight: '800', color: '#FFFFFF', marginBottom: '16px', lineHeight: '1.15' }}>
           A vida é feita de mudanças.<br /><span style={{ color: '#6B3A2A' }}>A sua começa aqui.</span>
         </h2>
